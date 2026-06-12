@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "email": "alice@example.com",
+    "projects": [
+      {
+        "id": 1,
+        "title": "CLI Tool",
+        "description": "A project management CLI",
+        "due_date": "2025-12-31",
+        "tasks": [
+          {"id": 1, "title": "Implement add-task", "status": "complete", "assigned_to": "Alice"},
+          {"id": 2, "title": "Write README", "status": "in-progress", "assigned_to": "Alice"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "email": "bob@example.com",
+    "projects": [
+      {
+        "id": 2,
+        "title": "API Service",
+        "description": "REST API backend",
+        "due_date": "2025-11-01",
+        "tasks": [
+          {"id": 3, "title": "Setup FastAPI", "status": "complete", "assigned_to": "Bob"},
+          {"id": 4, "title": "Add auth endpoints", "status": "pending", "assigned_to": "Bob"}
+        ]
+      }
+    ]
+  }
+]
